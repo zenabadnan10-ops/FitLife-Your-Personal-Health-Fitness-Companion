@@ -1,0 +1,5 @@
+1|1|2026-12-01|Weight Loss Plan|30|144|5|5|Completed
+2|1|2026-12-04|Weight Loss Plan|23|110|4|5|Partial
+3|1|2026-12-08|Weight Loss Plan|34|163|5|5|Completed
+4|1|2026-12-12|Weight Loss Plan|28|134|5|5|Completed
+5|1|2026-12-18|Weight Loss Plan|5|20|1|1|Completed

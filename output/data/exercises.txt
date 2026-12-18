@@ -1,0 +1,14 @@
+1|Jumping Jacks|Jump Rope|Cardio|0|0|5|0|Warm up exercise
+2|Squats|Quadriceps|Strength|0|0|8|0|Bodyweight squat
+3|Push Ups|Chest|Strength|1|0|8|0|Keep your body straight
+4|Dumbbell Rows|Back|Strength|1|1|10|0|Pull dumbbells toward waist
+5|Shoulder Press|Shoulders|Strength|1|1|8|0|Press dumbbells overhead
+6|Bicep Curls|Biceps|Strength|0|1|6|0|Curl dumbbells with control
+7|Tricep Dips|Triceps|Strength|1|0|6|0|Lower and press using chair
+8|Romanian Deadlift|Hamstrings|Strength|1|1|10|0|Hinge at hips with flat back
+9|Glute Bridges|Glutes|Strength|0|0|6|0|Lift hips and squeeze glutes
+10|Jogging|Running|Cardio|0|0|15|0|Steady pace jog
+11|Stationary Bike|Cycling|Cardio|0|3|15|0|Moderate resistance cycling
+12|Sun Salutation|Yoga|Flexibility|0|0|10|0|Flowing yoga sequence
+13|Hamstring Stretch|Stretching|Flexibility|0|0|5|0|Hold gentle stretch
+14|Arm Circles|Mobility|Flexibility|0|0|5|0|Controlled shoulder mobility
